@@ -1,0 +1,126 @@
+.appHeader {
+    width: fit-content;
+    height: auto;
+    background-color: #222831;
+    border: 2px solid #948979;
+    border-radius: 5px;
+    padding: 20px;
+    color: #DFD0B8;
+    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+    anchor-name: --appHeaderAnchor;
+    
+}
+
+.tickBox {
+    width: 17px;
+    height: 17px;
+    background-color: #393E46;
+    border: 1px solid #948979;
+    border-radius: 25px;
+    margin-left: 20px;
+}
+.tickBoxAlternate {
+    width: 17px;
+    height: 17px;
+    background-color: green;
+    border: 1px solid #948979;
+    border-radius: 25px;
+    margin-left: 20px;
+}
+.enterButton
+{
+    width: fit-content;
+    height: 50px;
+    border-radius: 5px;
+    background-color: #222831;
+    border: 1px solid #948979;
+    position: absolute;
+    color: #DFD0B8;
+    
+}
+.textBox {
+    width: fit-content;
+    height: fit-content;
+    background-color: #222831;
+    color: #DFD0B8;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    border-radius: 5px;
+    border: 1px solid #948979;
+    margin-left: 105px;
+    
+}
+
+.dynamictextBox {
+    width: fit-content;
+    height: fit-content;
+    
+    color: #DFD0B8;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    border-radius: 5px;
+    margin-left: 10px;
+  
+    
+    
+}
+.dynamicBox {
+    width: fit-content;
+    height: 20px;
+    background-color: #393E46; 
+    color: #DFD0B8;
+    
+    position-anchor: 10px;
+    font-family: Arial, sans-serif;
+    border-radius: 5px;
+    border: 1px solid #948979; 
+    position: absolute;
+    position-anchor: --textAnchor;
+    position-area: center;
+    margin-top: 100px;
+    font-size: medium;
+    margin-right: 75%;
+
+}
+#textReader {
+    width: fit-content;
+    height: fit-content;
+    top: anchor(top);
+    margin-left: auto;
+    margin-right: auto;
+    resize: none;
+    font-size: medium;
+    
+}
+#mainBody {
+    width: auto;
+    height: auto;
+    background-color: #222831;
+}
+#boxContainer{
+    width:max-content;
+    height: max-content;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+    border: 1px solid #948979;
+    padding: 10px;
+    anchor-name: --textAnchor;
+    background-color: #393E46;
+}
+
+.dynamicBoxContainer{
+    border-radius: 20px;
+    border: 1px solid #948979; 
+    display: flex;
+    align-items: center;
+    gap: 0px;
+    width: max-content;
+    height: fit-content;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: #393E46; 
+}
